@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7fafc;
+  color: #222;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.logo img {
+  height: 40px;
+}
+.newsletter-btn {
+  background: #ffd600;
+  color: #222;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.newsletter-btn:hover,
+.newsletter-btn.alt:hover {
+  background: #ffe066;
+}
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 2rem 2rem 2rem;
+  background: linear-gradient(90deg, #eaeaea 60%, #fff 100%);
+}
+.hero-text {
+  flex: 1 1 350px;
+  max-width: 500px;
+}
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+.hero-text .description {
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+}
+.cta-btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.cta-btn:hover,
+.cta-btn.large:hover {
+  background: #333;
+}
+.hero-image {
+  flex: 1 1 300px;
+  max-width: 400px;
+  text-align: center;
+}
+.hero-image img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+.hero-image .stat {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #555;
+}
+.impact {
+  background: #fff;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+.impact h2 {
+  color: #111;
+  margin-bottom: 2rem;
+}
+.impact-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.card {
+  background: #eaeaea;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 1.5rem;
+  max-width: 280px;
+  flex: 1 1 220px;
+}
+.card h3 {
+  color: #111;
+  margin-bottom: 0.75rem;
+}
+.cta-section {
+  background: #ffd600;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+.cta-section h2 {
+  color: #222;
+  margin-bottom: 1rem;
+}
+.cta-section p {
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+}
+.cta-btn.large {
+  font-size: 1.25rem;
+  padding: 1.25rem 2.5rem;
+  margin-right: 1rem;
+}
+.newsletter-btn.alt {
+  background: #fff;
+  color: #111;
+  border: 2px solid #111;
+  font-weight: bold;
+  padding: 1.25rem 2.5rem;
+  border-radius: 24px;
+  margin-top: 1rem;
+}
+.footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 2rem;
+  margin-top: 2rem;
+}
+.social-links {
+  margin-top: 0.75rem;
+}
+.social-links a {
+  color: #ffd600;
+  margin: 0 0.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+.social-links a:hover {
+  color: #fff;
+}
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 2rem 1rem;
+  }
+  .hero-text, .hero-image {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+  .impact-cards {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
